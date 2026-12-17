@@ -1,0 +1,12 @@
+name = "vyrnejb-api"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "vyrnejb-db"
+database_id = "6e4629d3-c691-49d4-b094-d02d83abbe5e"
+
+[vars]
+OWNER_EMAIL = "pajodortogotogo@gmail.com"
+ALLOWED_ORIGIN = "*"
